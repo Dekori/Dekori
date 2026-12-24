@@ -7,10 +7,10 @@ Operations Supervisor with 12+ years in high-volume freight logistics (FedEx Fre
 - **Frameworks & Data:** .NET Framework, ML.NET, ONNX Runtime, MS SQL Server (SSMS), WinForms
 - **Systems & Ops:** Docker, IntelliJ IDEA, Visual Studio, ACCOPS, Kronos, Hardware/Software Troubleshooting
 
-#### 🚧 Featured Projects (Uploading Soon)
+#### 🚀 Featured Projects (Uploading Soon)
 - **Hardware Telemetry Anomaly Classifier (C++, ONNX Runtime):** Inference pipeline that parses and flags anomalous hardware telemetry to speed up diagnostics and incident triage.
 - **IT Support Ticket Router (C#, .NET, ML.NET):** Automated ticket classification tool built to categorize and route support requests.
-- **2D Action RPG (Java 17, Docker, REST APIs):** Modular OOP game project with containerization and CI/CD integration in progress.
+- **Mobile Travel App Wireframe & Architecture (*Traverse*):** UI/UX wireframe and technical business plan designed for mobile travel workflows.
 
 #### 📫 Connect
 - **LinkedIn:** [linkedin.com/in/michael-trent-etto](https://www.linkedin.com/in/michael-trent-etto)
